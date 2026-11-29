@@ -7,7 +7,9 @@
     "temperature": 0.3,
     "max_tokens": 8192,
     "throttle_sec": 1,
-    "languages": ["zh"],
+    "languages": [
+      "zh"
+    ],
     "analysis_concurrency": 3,
     "enrichment_concurrency": 3
   },
@@ -16,7 +18,10 @@
   },
   "digest": {
     "max_items": 10,
-    "profile_order": ["tech-news", "tech-blog"],
+    "profile_order": [
+      "tech-news",
+      "tech-blog"
+    ],
     "category_groups": {},
     "default_group": "other",
     "default_group_limit": null
@@ -66,5 +71,16 @@
         "profile": "tech-news"
       }
     ]
+  },
+  "webhook": {
+    "enabled": true,
+    "url_env": "HORIZON_WEBHOOK_URL",
+    "delivery": "summary",
+    "platform": "generic",
+    "layout": "markdown",
+    "request_body": {
+      "title": "Horizon 日报 #{date}",
+      "desp": "#{summary}"
+    }
   }
 }
