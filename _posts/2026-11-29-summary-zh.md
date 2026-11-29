@@ -5,257 +5,232 @@ date: 2026-11-29
 lang: zh
 ---
 
-> 从 14 条内容中筛选出 10 条重要资讯。
+> 从 14 条内容中筛选出 9 条重要资讯。
 
 ---
 
 **科技新闻**
-1. [为何无法以 1 欧元出售邮箱：合规成本解析](#item-tech-news-1) ⭐️ 7.0/10
-2. [论文称可一次性在视觉语言模型中植入后门](#item-tech-news-2) ⭐️ 7.0/10
-3. [ExpressVPN 报告近 20 亿条凭据暴露于公开数据库](#item-tech-news-3) ⭐️ 7.0/10
-4. [Borland DOS 编译器从其自身二进制重建](#item-tech-news-4) ⭐️ 7.0/10
-5. [故障切换要常用，才能真管用](#item-tech-news-5) ⭐️ 7.0/10
-6. [论文用模运算把 FP64 矩阵乘法拆成低精度运算](#item-tech-news-6) ⭐️ 7.0/10
-7. [天文学家分析 GRAIL 数据发现四条月球地下隧道候选证据](#item-tech-news-7) ⭐️ 7.0/10
-8. [四起联邦案件追踪近 9.74 亿美元英伟达芯片流向中国](#item-tech-news-8) ⭐️ 6.0/10
-9. [Google Antigravity 自定义代理模式被指每 token 消耗四倍配额](#item-tech-news-9) ⭐️ 6.0/10
-10. [作者指控 Nvidia 传播盗版书籍并与 Adobe 共享](#item-tech-news-10) ⭐️ 6.0/10
+1. [为何无法提供 1 欧元邮箱：监管与合规成本](#item-tech-news-1) ⭐️ 7.0/10
+2. [研究提出权重空间编程一次性植入 VLM 后门](#item-tech-news-2) ⭐️ 7.0/10
+3. [Borland DOS 编译器据其自身二进制重建](#item-tech-news-3) ⭐️ 7.0/10
+4. [故障切换要可靠，就得经常演练](#item-tech-news-4) ⭐️ 7.0/10
+5. [论文探讨用低精度运算分解 FP64 矩阵乘法](#item-tech-news-5) ⭐️ 7.0/10
+6. [天文学家在月球表面下发现四条候选隧道证据](#item-tech-news-6) ⭐️ 7.0/10
+7. [ExpressVPN 称近 20 亿条凭据暴露在公开数据库](#item-tech-news-7) ⭐️ 6.0/10
+8. [Google Antigravity 自定义代理模式按 4 倍配额计费](#item-tech-news-8) ⭐️ 6.0/10
+9. [作者指控 Nvidia 传播盗版书籍并分享给 Adobe](#item-tech-news-9) ⭐️ 6.0/10
 
 ---
 
 ## 科技新闻
 
 <a id="item-tech-news-1"></a>
-### [为何无法以 1 欧元出售邮箱：合规成本解析](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/) ⭐️ 7.0/10
+### [为何无法提供 1 欧元邮箱：监管与合规成本](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/) ⭐️ 7.0/10
 
-作者以第一人称解释，监管合规成本使以 1 欧元价格出售电子邮件收件箱在商业上不可行。文中具体涉及 NIS2、德国 TKÜV 监控义务以及电子废弃物登记等规则，并说明这些义务如何落到小型托管服务商身上。文章属于作者对法规适用范围的个人分析与解读，并非监管机构的裁定或已生效的新规。
+一篇技术随笔解释了为何以 1 欧元价格出售电子邮件收件箱在现实中不可行：邮件服务可能被归入“公开可用的电子通信服务”提供者，从而触发电信监管、发票开具与合法监听等合规义务。作者指出，即便定价极低，仍需承担这些固定成本。评论者补充了具体司法辖区的细节：在德国，账户数达到 1 万时须按 TKÜV 规定购置 SINA Box 等设备以向警方和安全部门提供受控接入，未达门槛则须按请求人工配合；面向专业客户销售还可能被要求通过 Peppol 发送电子发票，而大量小额发票的成本出人意料地高。这些内容属于作者与评论者的分析与经验，而非已发布的定价或产品。
 
 hackernews · amaccuish · 11月29日 18:35 · [社区讨论](https://news.ycombinator.com/item?id=50690685)
 
-**「背景」** NIS2 是欧盟针对关键和重要实体（包括云服务、数据中心和托管服务商）的网络安全指令，要求相关企业完成注册、报告安全事件并满足一系列合规义务。作者在文中指出，按 NIS2 的规定，企业通常只需面对其设立所在国的监管机构，但云服务商、数据中心和托管公司（如作者运营的 Magic Pages）恰好被纳入这一范围。评论者补充了德国的具体规定：根据 TKÜV（电信监控技术实施条例），账户数达到 1 万个时须购置 SINA Box 等设备以向警方和安全部门提供受控访问，低于该门槛则需按请求人工配合。
+**「背景」** 文章讨论的是小型邮件服务商在欧盟（尤其德国）面临的合规门槛：一旦被认定为“公开可用的电子通信服务”提供者，就需承担电信级义务，包括合法监听配合。德国《电信监控条例》（TKÜV）规定，账户规模达到 1 万个时须部署专用监听设备（如 SINA Box），低于该门槛则按个案请求人工配合。社区讨论还指出，向专业客户销售邮箱可能触发通过 Peppol 网络发送电子发票的要求，而低价、高频的发票处理成本很高。
 
-**「社区讨论」** 有评论者提醒，作者对“公开提供电子通信服务提供商”这一法律定义的解读未必准确，建议咨询律师，并指出邮件可能只是博客的附属功能而非主要服务。另有评论补充德国实操细节：账户数达到 1 万时须购置 SINA Box 以满足 TKÜV 的合法监听要求，低于该门槛则需按请求人工配合。
+**「对小型邮件服务商的影响」** 对考虑以极低价格出售邮箱的小型服务商而言，合规成本可能远超订阅收入：评论者指出，面向专业客户开票时，需通过 Peppol 发送电子发票，而大量小额发票的发送成本相当高。在德国，评论者称账户数达到 1 万时须购置 SINA Box 以满足 TKÜV 的合法监听接入要求，未达门槛也需按请求人工配合。
+
+**「社区讨论」** 有评论者质疑作者对“公开可用的电子通信服务”的解读，认为若博客发布才是主业、邮件只是附属功能，法律定性可能不同，建议咨询律师。另有评论者从实操角度提醒，低价销售会带来支付与开票负担，并称在德国达到 1 万账户门槛后须按 TKÜV 部署监听接入设备。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/">Why I can&#x27;t sell you a €1 email inbox | Jannis Fedoruk-Betschki</a></li>
+<li><a href="https://news.ycombinator.com/item?id=7864479">FYI, in Germany if you provide more than 10000 ... | Hacker News</a></li>
+<li><a href="https://peppolvalidator.com/peppol-mandates">Peppol E-Invoicing Mandates by Country (2026 / 2027 / 2028)</a></li>
+<li><a href="https://www.taxilla.com/peppol-e-invoicing-mandate-countries-2026-guide">Peppol E-Invoicing Mandate Countries 2026 Guide - taxilla.com</a></li>
+<li><a href="https://finbite.eu/en/e-invoicing-mandates-europe-2026/">E-Invoicing Mandates in Europe 2026: The Full Table - finbite.eu</a></li>
 
 </ul>
 </details>
 
-**标签**: `#email`, `#regulation`, `#compliance`, `#hosting`, `#small-business`
+**标签**: `#email`, `#regulation`, `#infrastructure`, `#small-business`, `#compliance`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [论文称可一次性在视觉语言模型中植入后门](https://arxiv.org/abs/2611.27425) ⭐️ 7.0/10
+### [研究提出权重空间编程一次性植入 VLM 后门](https://arxiv.org/abs/2611.27425) ⭐️ 7.0/10
 
-一篇 arXiv 论文（编号 2611.27425）提出名为 TrojanMaxxing 的“权重空间编程”方法，声称能一次性向视觉语言模型（VLM）植入后门，使其在遇到特定输入时输出攻击者预设的结果。该成果目前仅为论文层面的主张，尚无独立复现或实测数据佐证。由于来源未提供摘要正文，方法的具体条件、适用范围与成功率均不明确。
+一篇 arXiv 论文提出名为 TrojanMaxxing 的权重空间编程方法，声称可对视觉语言模型（VLM）实现“一次性”后门植入。该论文目前仅为 arXiv 投稿，尚无独立复现或第三方验证，因此其效果与适用范围仍属作者主张而非已确认的能力。Hacker News 的讨论主要围绕这类操纵是否算传统意义上的后门，以及是否应把不可信模型等同于不可信程序来对待。
 
 hackernews · hvp1621 · 11月29日 17:12 · [社区讨论](https://news.ycombinator.com/item?id=50689903)
 
-**「背景」** “权重空间编程”把神经网络的权重当作可读写的程序：直接读取权重以理解网络计算的内容，并直接编辑权重来改变其行为，而不是完全交给优化器训练。arXiv 上近期已有工作探讨大语言模型能否检查并改写另一个网络的参数（arXiv:2611.27920）。本次论文把这一思路用于视觉语言模型，声称能以一次性（one-shot）方式植入后门。
+**「背景」** 视觉语言模型（VLM）的后门通常指模型在遇到特定触发输入时产生攻击者预设的输出，传统植入方式依赖数据投毒或梯度优化训练。据 arXiv 论文摘要，TrojanMaxxing 将后门植入重新表述为权重空间编程（WSP）任务，使用 Claude Opus 5.5 和 Mythos 5.2 智能体直接检查并修改模型权重，无需任何优化或训练方法，同时协同设计视觉触发图案。
 
-**「影响」** 若该方法成立，模型分发环节的信任问题将更突出：使用方难以仅凭来源判断权重是否被植入触发行为，需要把模型权重当作不可信代码对待并加强检测。评论者 meindnoch 也主张，不应在无法信任的环境里运行来路不明的模型。
+**「实际影响」** 若该方法成立，则意味着仅凭模型权重本身就可能携带针对特定输入的操纵行为，使用方在部署来源不明的 VLM 时需将其视为不可信代码，而非仅依赖输入过滤或提示层防护。评论者 jameshart 指出，商品化 VLM 对攻击者可控输入的响应本就不应被信任，因此这类后门的实际增量风险可能小于标题暗示的程度。
 
-**「社区讨论」** 评论者对“后门”的定义存在分歧：jameshart 认为这更像操纵模型误处理特定输入，而非传统后门，且商品化 VLM 本就不应信任攻击者可控的输入。zodwick 则担忧高水平行为者可在极低触发概率下植入类似 Stuxnet 的 Trojan 行为，并呼吁尽快发展检测手段；tripdout 质疑人类无法理解权重、LLM 却能理解这一前提。
+**「社区讨论」** 部分评论者质疑这些行为是否符合传统后门定义，认为它只是让模型对特定输入产生攻击者选定的输出，前提是模型被部署到依赖该输入的系统里。meindnoch 主张应把 AI 模型当作程序二进制对待，不运行不可信模型；zodwick 则担忧高水平行为者可能植入极低触发率的“特洛伊”行为，并呼吁尽快发展检测手段。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://arxiv.org/abs/2611.27920">[2611.27920] Autonomous Parameter Surgery: How LLMs Implant...</a></li>
-<li><a href="https://rikiyat.github.io/blog/weight-space-programming/">Sparks of Weight - Space Programming : LLMs can natively read...</a></li>
+<li><a href="https://arxiv.org/abs/2611.27425">[2611.27425] TrojanMaxxing: One-shotting VLM Backdoors with ...</a></li>
+<li><a href="https://arxiv.org/pdf/2611.27425v1">TrojanMaxxing: One-shotting VLM Backdoors with Weight-Space ...</a></li>
+<li><a href="https://daily.dev/posts/trojanmaxxing-one-shotting-vlm-backdoors-with-weight-space-programming-cmfktlm0r">TrojanMaxxing: One-shotting VLM backdoors with...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI security`, `#vision-language models`, `#backdoors`, `#model supply chain`, `#open source AI`
+**标签**: `#AI security`, `#vision-language models`, `#backdoors`, `#model weights`, `#adversarial machine learning`
 
 ---
 
 <a id="item-tech-news-3"></a>
-### [ExpressVPN 报告近 20 亿条凭据暴露于公开数据库](https://www.expressvpn.com/research/2billion-credentials-exposed) ⭐️ 7.0/10
+### [Borland DOS 编译器据其自身二进制重建](https://github.com/abedegno/borland-reborn) ⭐️ 7.0/10
 
-ExpressVPN 研究团队报告称，一个可公开访问的数据库暴露了近 20 亿条凭据。该报告由厂商研究团队发布，目前尚无法从所给材料中独立核实这一数字，也未说明数据的具体来源、时间范围和受影响对象。
+GitHub 项目 borland-reborn 尝试从 Borland DOS 编译器自身的二进制文件出发，重建这些编译器。该项目在 Hacker News 上引发讨论，评论者补充了 Turbo Pascal 3.01A（DOS）和 Turbo Pascal 3（CP/M Z80）的带注释反汇编，以及 Turbo Pascal 6 的 TURBO.EXE（IDE 与编译器）反汇编/泄露版本。目前没有来源说明重建覆盖了哪些编译器版本、完成度如何，或产物能否直接使用。
+
+hackernews · frostbyte7 · 11月29日 12:51 · [社区讨论](https://news.ycombinator.com/item?id=50687448)
+
+**「背景」** Borland 的 Turbo Pascal 是面向 CP/M、CP/M-86 和 MS-DOS 的编译器与集成开发环境，在 1980 年代以较低价格和完整工具链获得广泛使用。此次项目针对的正是这类 DOS 时代编译器，其原始二进制成为重建工作的唯一依据。
+
+**「实际影响」** 对逆向工程和复古计算爱好者而言，这类重建工作可为分析用这些编译器生成的二进制提供参照；一位评论者表示，这对反编译由这些编译器编译出的程序“会非常有帮助”，并提到自己在做类似的 MSVC 寄存器分配研究项目 c2scope。不过，这些用途目前只是评论者的预期，尚无证据表明重建产物已可用于实际编译或验证。
+
+**「社区讨论」** 评论者 humblefly 质疑这类源码的实际价值，认为在 AI 出现之前它只比原始反编译器输出略好，并贴出一段宏风格代码作为例子；elvis70 则补充了多个相关反汇编资源链接。另有评论者回忆 1994 年在 286 机器上用这些编译器写 C++ 课程作业的经历，但这些属于个人回忆，不构成对项目技术价值的判断。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Turbo_Pascal">Turbo Pascal - Wikipedia</a></li>
+<li><a href="https://turbopascal.org/">Turbo Pascal - Turbo Pascal Compiler</a></li>
+
+</ul>
+</details>
+
+**标签**: `#reverse-engineering`, `#compilers`, `#retrocomputing`, `#borland`, `#decompilation`
+
+---
+
+<a id="item-tech-news-4"></a>
+### [故障切换要可靠，就得经常演练](https://bencane.com/posts/2026-11-25-failover-often/) ⭐️ 7.0/10
+
+运维博客文章《If you want failover to work well, use it often》主张，故障切换机制只有在被例行演练时才能可靠工作，并援引社区中真实的演练与混沌工程实践作为佐证。文章本身是经验性的运维建议，而非新工具发布或经独立测量的性能结果；其核心论点是：把切换当作日常操作而非应急预案，才能暴露并修复隐藏问题。
+
+hackernews · madflojo · 11月29日 17:02 · [社区讨论](https://news.ycombinator.com/item?id=50689816)
+
+**「背景」** 高可用（HA）与灾难恢复方案通常依赖主备切换、多可用区或多数据中心冗余，但配置正确不等于切换可用。混沌工程通过受控地注入延迟、断连、可用区故障等来验证系统可靠性，是检验这类机制是否真正生效的常见手段。
+
+**「实际影响」** 对运维团队而言，可操作的结论是把故障切换纳入发布流程和日常维护（如滚动重启、定期切换演练），而不是等到真实故障时才第一次执行。评论中的经验显示，持续演练能显著缩短切换耗时并减少所需人力，但这也意味着团队需要承担演练本身带来的风险与协调成本。
+
+**「社区讨论」** 评论者普遍认同这一观点并补充了具体做法：有人定期做滚动重启，偶尔直接断电测试；romanhn 提到在 PagerDuty 时期定期开展“Failure Fridays”，受控地对某个子系统注入延迟、断连和可用区故障；stroebs 称所在企业每周切换一次数据中心，发布流程从耗时 8 小时、需要 10 至 15 名工程师缩短到 1 至 2 分钟、单人完成。这些均为个人经验陈述，而非独立验证的数据。
+
+**标签**: `#reliability-engineering`, `#high-availability`, `#chaos-engineering`, `#devops`, `#incident-response`
+
+---
+
+<a id="item-tech-news-5"></a>
+### [论文探讨用低精度运算分解 FP64 矩阵乘法](https://arxiv.org/abs/2609.37693) ⭐️ 7.0/10
+
+一篇 arXiv 论文提出用组合优化方法，把单次高精度 FP64 矩阵乘法拆解为多次低精度运算，再借助模运算（中国剩余定理）重组出精确结果，以利用现代 AI GPU 在 FP4/FP6/FP8/INT8 上的高吞吐。该思路针对的是 Blackwell 等 AI 优化 GPU 低精度算力强、FP64 算力弱的结构性矛盾。目前可获取的信息仅有标题、摘要片段和部分评论，论文的实际加速效果与新颖性尚未得到独立验证。
+
+hackernews · peter\_d\_sherman · 11月29日 06:58 · [社区讨论](https://news.ycombinator.com/item?id=50685643)
+
+**「背景」** 现代 AI 加速 GPU 的算力配置明显偏向低精度格式：评论者 adrian\_b 指出，NVIDIA 消费级与数据中心 GPU 的硬件 FP64:FP32 吞吐比仅为 1:64，因此用 FP32 软件模拟 FP64 反而可能更快。该论文正是针对这一硬件现实，尝试用模运算与中国剩余定理把一次高精度 FP64 矩阵乘法拆解为多次低精度运算再重组结果。
+
+**「实际影响」** 评论者 adrian\_b 指出，现代 NVIDIA 消费级与数据中心 GPU 的 FP64:FP32 吞吐比为 1:64，因此用 FP32 软件实现 FP64 运算（并正确处理指数范围和特殊值）可比硬件 FP64 快约 4 倍，借助张量单元还可能更高。这意味着科学计算用户若依赖这些 GPU 的硬件 FP64，可能反而慢于精心编写的低精度模拟实现。
+
+**「社区讨论」** 评论者对论文的优化目标提出疑问：saagarjha 认为论文难以读懂，且似乎在最小化 GEMM 次数，而非按所需精度下最快的 GEMM 来归一化，他不理解为何要关心 GEMM 数量更少。nukanse 则提出更发散的观点，认为应让 AI 搜索比神经元树更高效的函数集合，而不必局限于乘加运算。
+
+**标签**: `#numerical-precision`, `#GPU-computing`, `#matrix-multiplication`, `#scientific-computing`, `#hardware-acceleration`
+
+---
+
+<a id="item-tech-news-6"></a>
+### [天文学家在月球表面下发现四条候选隧道证据](https://www.solidot.org/story?sid=86022) ⭐️ 7.0/10
+
+研究人员通过分析 NASA GRAIL 双探测器测绘的月球引力场数据，报告发现了四条地下隧道的候选证据。这些结构可能由远古熔岩流掏空形成，每条宽度可能超过一公里，埋藏在约 100 米厚的月岩之下。四个候选位置分别位于月球最大蜿蜒月谷 Vallis Schröteri、月谷 Rima Mairan，以及 Wollaston 陨石坑附近的两处。研究给出的引力特征指向宽度不足 2 公里、深约 100 米的隧道结构，但这是候选证据，尚非已确认的发现。
+
+rss · Solidot · 11月29日 12:44
+
+**「背景」** 月球上的熔岩管被认为由远古熔岩流冲刷掏空形成，长期只是理论推测。NASA 的 GRAIL 双探测器曾对月球引力场进行高精度测绘，此次研究正是借助这类引力数据寻找地下空洞的引力异常。此前已有研究在 Vallis Schröteri 一带提出过候选熔岩管结构，本次则用更新的引力模型进一步细化其位置与特征，并扩展到另外三处候选地点。
+
+**「潜在影响」** 若这些结构得到进一步确认，它们既可作为研究月球火山与地质历史的窗口，也可能为未来载人月球探索提供天然辐射与温度屏蔽的庇护所；不过当前结论仍属候选证据，尚不足以支撑工程选址决策。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.hou.usra.edu/meetings/lpsc2026/pdf/1312.pdf">NEW LUNAR LAVA TUBE CANDIDATE ALONG VALLIS SCHRÖTERI FROM THE ...</a></li>
+<li><a href="https://www.sciencealert.com/astronomers-detect-evidence-of-vast-tunnels-beneath-the-surface-of-the-moon">Astronomers Detect Evidence of Vast Tunnels Beneath The ...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#space`, `#planetary-science`, `#lunar-geology`, `#gravity-mapping`, `#science-news`
+
+---
+
+<a id="item-tech-news-7"></a>
+### [ExpressVPN 称近 20 亿条凭据暴露在公开数据库](https://www.expressvpn.com/research/2billion-credentials-exposed) ⭐️ 6.0/10
+
+ExpressVPN 研究团队发布报告称，一个可公开访问的数据库暴露了近 20 亿条凭据。该结论来自厂商自行发布的研究文章，目前公开信息未说明数据来源、去重后的唯一凭据数量、涉及的服务或用户范围，也未说明数据库是否已被关闭。因此，20 亿这一数字应理解为记录条数，而非独立验证的受影响人数。
 
 hackernews · basilgohar · 11月29日 17:26 · [社区讨论](https://news.ycombinator.com/item?id=50690043)
 
-**「背景」** ExpressVPN 的研究称，安全研究员 Jeremiah Fowler 发现了一个未设访问保护的公开数据库，其中包含近 20 亿条凭据，涉及密码、会话令牌、Cookie 和邮箱登录信息。Cybernews 的报道进一步指出，该数据库汇集了多起数据泄露事件的数据，以明文形式存放在 8,471 个文件夹中。目前尚不清楚该数据库的归属方，ExpressVPN 认为它可能是非法交易市场的一部分，也可能是已停用但未妥善保护的合法研究数据库。
+**「背景」** ExpressVPN 的研究称，安全研究员 Jeremiah Fowler 发现了一个未设密码、可公开访问的数据库，其中包含约 20 亿条登录记录，涉及密码、会话令牌、Cookie 和邮箱登录信息。Cybernews 的报道进一步指出，该数据库汇集了多起数据泄露事件的数据，以明文形式存放在 8,471 个文件夹中。这些外部报道与 ExpressVPN 的研究相互印证，但均未说明记录去重后的独立用户规模。
 
-**「社区讨论」** 有评论者询问该数据集是否已被或可以被 Have I Been Pwned（HIBP）收录，另有人关心如何将其导入自己的数据库。还有评论者质疑其中有多少凭据是唯一的，并指出若按约 60 亿互联网用户估算，这一规模可能覆盖三成以上用户；这些均为社区推测，并非已证实的事实。
+**「社区讨论」** Hacker News 评论主要关注两点：有用户询问该数据集是否已被或能被 Have I Been Pwned（HIBP）收录，以便用户查询自身是否受影响；也有人质疑近 20 亿条记录中有多少是唯一凭据，认为重复数据可能使实际影响被高估。这些均为社区提出的疑问，尚无证据表明已有结论。
 
 <details><summary>参考链接</summary>
 <ul>
 <li><a href="https://www.expressvpn.com/research/2billion-credentials-exposed">2 Billion Credentials Exposed in Massive Database Leak</a></li>
 <li><a href="https://cybernews.com/security/supersized-dataset-2-billion-records-exposed/">2 Billion Records Exposed in Massive Credential Leak | Cybernews</a></li>
-<li><a href="https://www.howtogeek.com/2-billion-passwords-are-exposed-and-multiple-malware-strains-behind-the-leak/">2 billion passwords are exposed, and multiple malware strains ...</a></li>
+<li><a href="https://www.cnet.com/tech/services-and-software/unsecured-database-exposes-2-billion-login-records/">An Unsecured Database Exposed About 2 Billion Login Records</a></li>
 
 </ul>
 </details>
 
-**标签**: `#security`, `#data breach`, `#credentials`, `#privacy`
-
----
-
-<a id="item-tech-news-4"></a>
-### [Borland DOS 编译器从其自身二进制重建](https://github.com/abedegno/borland-reborn) ⭐️ 7.0/10
-
-GitHub 项目 borland-reborn 尝试从 Borland DOS 编译器自身的二进制文件出发，重建这些编译器。该项目在 Hacker News 上引发讨论，评论者补充了 Turbo Pascal 3.01A for DOS、Turbo Pascal 3 for CP/M Z80 的带注释反汇编，以及 Turbo Pascal 6 的 TURBO.EXE（IDE 与编译器）反汇编/泄露版本。目前可确认的是仓库与相关反汇编资源的存在，重建成果的完整程度与可用性尚无法从现有材料核实。
-
-hackernews · frostbyte7 · 11月29日 12:51 · [社区讨论](https://news.ycombinator.com/item?id=50687448)
-
-**「背景」** Borland 的 Turbo Pascal 由 Anders Hejlsberg 最初开发，以编译速度极快著称；Turbo Pascal 与后来的 Turbo C 一起，使 Borland 成为 PC 开发工具领域的重要厂商。Turbo Assembler 于 1988 年发布，可与 Turbo Pascal、Turbo C、Turbo C++ 等 Borland 语言产品配合使用。这些工具长期以二进制形式分发，原始源码并未公开，因此从二进制重建编译器需要逆向工程手段。
-
-**「实际影响」** 对使用这些编译器编译出的二进制进行逆向或反编译的项目而言，重建后的编译器源码可作为对照参考；评论者 noahbp 表示这对其类似工作有帮助，并提到自己在做针对 MSVC 编译产物的 c2scope 项目。
-
-**「社区讨论」** 有评论者质疑此类源码的实际用途，认为在 AI 之前它只比原始反编译输出略好，并贴出一段反编译代码作为示例；也有人回忆 1994 年在 286 上用这些编译器写 C++ 课程作业的经历。另有评论者分享了受 Turbo Pascal/Basic 编辑器启发的网页编辑器项目。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Turbo_Pascal">Turbo Pascal - Wikipedia</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Turbo_Assembler">Turbo Assembler - Wikipedia</a></li>
-
-</ul>
-</details>
-
-**标签**: `#reverse-engineering`, `#compilers`, `#retrocomputing`, `#DOS`, `#open-source`
-
----
-
-<a id="item-tech-news-5"></a>
-### [故障切换要常用，才能真管用](https://bencane.com/posts/2026-11-25-failover-often/) ⭐️ 7.0/10
-
-这篇运维导向的文章主张，故障切换机制应当被例行演练，让恢复成为一条持续被测试的路径，而不是只在紧急时才启用的未验证流程。文章没有给出具体产品、版本或实测数据，属于经验性工程建议，而非发布或基准结果。
-
-hackernews · madflojo · 11月29日 17:02 · [社区讨论](https://news.ycombinator.com/item?id=50689816)
-
-**「背景」** 高可用系统通常依赖主备切换或集群重选来维持服务，但这条恢复路径若长期不触发，其正确性和耗时都缺乏验证。文章把这一常见隐患作为出发点，强调演练频率本身就是可靠性的一部分。
-
-**「实践影响」** 对运维团队而言，这意味着应把故障切换纳入日常维护和发布流程，例如在打补丁时顺带做滚动重启，从而在真实故障前确认切换可用。评论者提到，信任高可用之后，可以放心把服务器或服务下线维护，并保留“随时能起一台新服务器”的兜底方案。
-
-**「社区讨论」** 有评论者表示自己已在集群中做滚动重启，并偶尔模拟断电来验证切换；romanhn 提到在 PagerDuty 期间定期开展 Failure Fridays，受控地对某个子系统注入延迟、断连和可用区故障。dangoodmanUT 指出 FoundationDB 的设计哲学是只保留恢复路径、没有“正常”与“恢复”两套重配置，因此恢复路径被持续测试；pizzafeelsright 则用“敢不敢拔 RAID 盘”来检验团队对冗余的信心。
-
-**标签**: `#reliability-engineering`, `#high-availability`, `#chaos-engineering`, `#distributed-systems`, `#operations`
-
----
-
-<a id="item-tech-news-6"></a>
-### [论文用模运算把 FP64 矩阵乘法拆成低精度运算](https://arxiv.org/abs/2609.37693) ⭐️ 7.0/10
-
-一篇 arXiv 论文提出用组合优化方法，把单次高精度 FP64 矩阵乘法分解为多次低精度运算，再借助模运算（中国剩余定理）精确重组结果。该思路针对的是 AI 优化 GPU 在 FP4、FP6、FP8、INT8 等低精度上很快、在科学计算所需的 FP64 上却很弱这一落差。目前仅有标题、摘要级概述和部分评论，缺少完整论文细节、基准测试与同行验证，arXiv 编号也显得异常，因此实际效果尚不确定。
-
-hackernews · peter\_d\_sherman · 11月29日 06:58 · [社区讨论](https://news.ycombinator.com/item?id=50685643)
-
-**「背景」** 该论文的核心思路是把一次高精度矩阵乘法拆成多次低精度运算，再用模算术（中国剩余定理）把结果精确重组。这一数学工具本身是经典数论方法，并非新发明；其新意在于把它用于弥合 AI 优化 GPU 与科学计算需求之间的精度落差。
-
-**「潜在影响」** 若该方法成立，科学计算用户可能不必依赖硬件 FP64 单元，而能在低精度算力更强的 GPU 上以多次低精度运算换取高精度结果；代价是运算次数和重组开销增加，精度与特殊值处理是否正确仍需验证。评论者 adrian\_b 称，现代 NVIDIA GPU 的 FP64:FP32 吞吐比为 1:64，用 FP32 软件实现 FP64 运算在正确处理指数范围和特殊值时可达硬件约 4 倍速度，但这只是个人说法，未经论文或独立测试确认。
-
-**「社区讨论」** 评论者 lucamark 概括称，论文用中国剩余定理把 FP64 矩阵乘法拆成多个低精度小乘法再精确重组；saagarjha 则质疑论文似乎以最少 GEMM 次数为目标，而非按目标精度下最快的 GEMM 来归一化，不理解为何要关心 GEMM 数量更少。另有 nukanse 提出用 AI 搜索更高效的神经元替代函数，与论文主题关联较弱。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.cut-the-knot.org/blue/Euler.shtml">Euler Function and Theorem</a></li>
-
-</ul>
-</details>
-
-**标签**: `#numerical-precision`, `#gpu-computing`, `#scientific-computing`, `#matrix-multiplication`, `#hardware-acceleration`
-
----
-
-<a id="item-tech-news-7"></a>
-### [天文学家分析 GRAIL 数据发现四条月球地下隧道候选证据](https://www.solidot.org/story?sid=86022) ⭐️ 7.0/10
-
-科学家通过分析 NASA 双探测器 GRAIL（Gravity Recovery and Interior Laboratory）绘制的月球引力场数据，识别出四个可能存在的地下隧道候选结构。这些结构分别位于月球最大蜿蜒月谷 Vallis Schröteri、月谷 Rima Mairan 以及 Wollaston 陨石坑附近（共两处），引力特征均指向宽度不足 2 公里、埋藏在约 100 米厚岩层之下的隧道。研究将其视为候选证据而非已确认的发现，隧道被认为由远古熔岩流冲刷掏空形成。
-
-rss · Solidot · 11月29日 12:44
-
-**「背景」** 月球表面的蜿蜒月谷（rille）被认为是远古熔岩流留下的通道，Vallis Schröteri 是月球上最大的蜿蜒月谷，位于近地面。NASA 的 GRAIL 任务用两颗探测器在极轨道上以更高精度和分辨率测绘月球重力场，其延展任务阶段的低轨道高度使探测小尺度地表或地下结构成为可能。
-
-**「潜在影响」** 若后续观测证实，这类地下隧道既可作为研究月球火山与地质历史的窗口，也可能为未来月球载人活动提供天然辐射与温差屏蔽的庇护空间；但目前结论仍属基于引力异常的间接推断，尚需其他探测手段验证。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Schroter&#x27;s_Valley">Schroter&#x27;s Valley - Wikipedia</a></li>
-<li><a href="https://www.academia.edu/35598450/Evidence_of_large_empty_lava_tubes_on_the_Moon_using_GRAIL_gravity">Evidence of large empty lava tubes on the Moon using GRAIL gravity</a></li>
-
-</ul>
-</details>
-
-**标签**: `#space`, `#planetary-science`, `#lunar-geology`, `#remote-sensing`, `#science-news`
+**标签**: `#security`, `#data breach`, `#credentials`, `#privacy`, `#vpn`
 
 ---
 
 <a id="item-tech-news-8"></a>
-### [四起联邦案件追踪近 9.74 亿美元英伟达芯片流向中国](https://ailately.com/articles/chip-smuggling-route-to-china) ⭐️ 6.0/10
+### [Google Antigravity 自定义代理模式按 4 倍配额计费](https://github.com/google-antigravity/antigravity-cli/issues/1890) ⭐️ 6.0/10
 
-据 Hacker News 上的一篇报道，四起美国联邦案件追踪到价值近 9.74 亿美元的英伟达芯片和服务器流向中国。该报道目前仅提供了标题层面的信息，未披露案件细节、涉案主体、时间跨度或具体执法结果。相关讨论中，有评论者指出这一金额跨越多年，并援引英伟达上一季度 1150 亿美元营收作为对比。
+GitHub 上 google-antigravity/antigravity-cli 的 issue \#1890 报告称，Google Antigravity 的 ACP 自定义代理（custom-agent）模式按每 token 约 4 倍配额计费。社区评论进一步指出，某些系统提示词会触发 HTTP 429 错误，有用户称在仅改动系统提示中几个触发词、其余请求完全相同的情况下复现了这一现象。上述说法来自 issue 报告和用户自述，尚未见 Google 官方确认或独立测量。
 
-hackernews · ryanedennis · 11月29日 18:28 · [社区讨论](https://news.ycombinator.com/item?id=50690625)
+hackernews · bloopernova · 11月29日 10:46 · [社区讨论](https://news.ycombinator.com/item?id=50686688)
 
-**「背景」** 该报道汇总的是美国司法部从 2025 年 11 月至 2026 年 10 月间公布的案件，涉及 11 名被告和约 9.74 亿美元被转运的 Nvidia 芯片及服务器。此前，2026 年 11 月已有 15 名国家安全与 AI 领域人士致信司法部，要求调查 Nvidia 对非法转运其芯片是否知情；同年 8 月，台湾方面还起诉了 9 人，其中包括一名 Nvidia 分销经理和两名 Super Micro 销售经理，指控其转运 130 台受限 AI 服务器。
+**「背景」** Google Antigravity 通过 Agent Client Protocol（ACP）接入自定义代理，用户可在默认代理之外配置具名子代理。据外部报道，Antigravity CLI 1.5.17 中自定义代理按每 token 约四倍于默认代理的 Gemini 配额计费，且此前变更日志未作说明；Google 协作者在 11 月 27 日关闭 issue \#1890 时称这是有意为之、并非回归。
 
-**「社区讨论」** 评论者对执法力度看法不一：有人以英伟达单季 1150 亿美元营收为参照，认为约 10 亿美元、跨多年的规模相对有限；也有人质疑这只是被查获的部分，实际流通可能更多。另有评论者追问美国禁止中国企业购买英伟达芯片的具体理由，这些均属个人观点而非已证实事实。
+**「对开发者的影响」** 使用 ACP 自定义代理的开发者需要按约 4 倍于普通调用的配额预算来规划用量，否则可能更快耗尽额度；同时，系统提示词内容可能直接导致请求被拒（429），在依赖自定义代理搭建工作流时需预留降级或切换方案。
+
+**「社区讨论」** 有评论者（mkagenius）表示原以为“custom agent”指接入 OpenAI 或 Claude 代理，实际发现任何具名子代理都按 4 倍计费，并对这一限制的目的感到困惑；haellsigh 则称 ACP 虽被支持却难以实际使用。另有评论（polotics、misiek08）借此事表达对 Google 产品频繁变动、封禁与申诉渠道不透明的担忧，这些属于个人经验与观点，并非对本次计费问题的直接验证。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://explainx.ai/blog/nvidia-chip-smuggling-four-doj-cases-974-million-playbook-november-2026">Four DOJ Cases Map $974M in Nvidia Chip Smuggling to China</a></li>
-<li><a href="https://www.nbcnews.com/tech/tech-news/doj-urged-investigate-nvidia-china-chip-smuggling-rcna609879">DOJ urged to investigate Nvidia over China chip smuggling</a></li>
-<li><a href="https://www.techtimes.com/articles/325419/20260825/nvidia-manager-unlocked-b300-server-diversion-china-taiwan-indictment-says.htm">Nvidia Manager Unlocked B300 Server Diversion To China ...</a></li>
+<li><a href="https://aiweekly.co/alerts/google-antigravity-clis-4x-custom-agent-quota-is-intentional">Google: Antigravity CLI&#x27;s 4x custom-agent quota is ...</a></li>
+<li><a href="https://runtimewire.com/article/google-s-antigravity-custom-agents-now-burn-4x-the-quota">Google&#x27;s Antigravity custom agents now burn 4x the quota</a></li>
+<li><a href="https://nomadictechco.com/blog/google-antigravity-custom-agents-reportedly-using-4x-quota-how-to-check-and-cont">Google Antigravity Custom Agents Reportedly Using 4x Quota ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#export controls`, `#Nvidia`, `#semiconductors`, `#AI hardware`, `#tech policy`
+**标签**: `#google-antigravity`, `#api-quotas`, `#developer-tools`, `#ai-agents`, `#platform-policy`
 
 ---
 
 <a id="item-tech-news-9"></a>
-### [Google Antigravity 自定义代理模式被指每 token 消耗四倍配额](https://github.com/google-antigravity/antigravity-cli/issues/1890) ⭐️ 6.0/10
+### [作者指控 Nvidia 传播盗版书籍并分享给 Adobe](https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/) ⭐️ 6.0/10
 
-GitHub 上 google-antigravity/antigravity-cli 的 issue \#1890 报告称，Google Antigravity 的 ACP 自定义代理（custom-agent）模式按 token 计费时消耗的配额约为普通模式的四倍。该问题在 Hacker News 上引发讨论，评论者补充称，当系统提示词包含某些触发词时，Antigravity 会返回 HTTP 429 错误。有评论者声称这一四倍计费行为是 Google 有意为之，并链接到另一个 issue，但所给材料未提供该链接内容或官方确认，因此该说法仍属未经证实的社区主张。
-
-hackernews · bloopernova · 11月29日 10:46 · [社区讨论](https://news.ycombinator.com/item?id=50686688)
-
-**「背景」** 该问题指向 Antigravity CLI 的版本变化：据相关 GitHub issue 记录，从 1.5.17 起，\`agy acp --agent\` 在相同自定义 agent、模型和提示词下，每 token 消耗的 Gemini 周配额与 5 小时配额是 1.5.16 的 4.00 倍。另有报告称，在 1.5.17 或 1.5.18 中，即使未选择自定义 agent，普通 Antigravity 线程也可能触发 custom-agent 计费路径。Google 协作者在关闭该 issue 时称这是有意为之、并非回归，但此前没有变更日志说明。
-
-**「对开发者的影响」** 使用 ACP 自定义代理的开发者可能在实际消耗上远高于预期，需要按四倍配额估算成本，并留意系统提示词措辞可能触发 429 限流。在官方说明出现前，建议对自定义代理调用单独监控配额消耗，并准备回退到普通模式的方案。
-
-**「社区讨论」** 评论者对四倍计费的实际范围感到困惑：mkagenius 原以为 custom agent 指 OpenAI 或 Claude 等外部代理，结果发现任何具名子代理都会被按四倍计费。haellsigh 称通过仅改动系统提示词中几个触发词的对照请求，验证了 429 与提示词内容相关，并认为支持 ACP 却不真正允许使用“完全离谱”。polotics 则表示因担心 Google 产品频繁变动及账号连带风险，已将支出转向 Anthropic、OpenRouter 和 Cerebras。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://github.com/google-antigravity/antigravity-cli/issues/1890">[Bug]: agy acp --agent consumes 4x Gemini...</a></li>
-<li><a href="https://github.com/pingdotgg/t3code/issues/44967">[Bug]: Ordinary Antigravity threads may incur custom-agent ...</a></li>
-<li><a href="https://aiweekly.co/alerts/google-antigravity-clis-4x-custom-agent-quota-is-intentional">Google: Antigravity CLI&#x27;s 4x custom-agent quota is ...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#google-antigravity`, `#api-quotas`, `#developer-tools`, `#ai-agents`, `#platform-reliability`
-
----
-
-<a id="item-tech-news-10"></a>
-### [作者指控 Nvidia 传播盗版书籍并与 Adobe 共享](https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/) ⭐️ 6.0/10
-
-据 TorrentFreak 报道，作者在修订后的起诉书中指控 Nvidia 使用 aria2c 和 put.io 从 Anna&\#x27;s Archive、LibGen 等影子图书馆下载盗版书籍，并在 BitTorrent 下载过程中向第三方上传文件片段，下载完成后还进行了“做种”（seeding）。起诉书称 Nvidia 虽采取了一些限制做种的措施，但并未完全停止，且相关文件还被分享给了 Adobe。这些目前均为原告的指控，尚未经法院认定。
+据 TorrentFreak 报道，作者在修订后的起诉书中指控 Nvidia 使用 aria2c 和 put.io 从 Anna&\#x27;s Archive、LibGen 等影子图书馆下载盗版书籍，并在 BitTorrent 下载过程中向第三方上传文件片段，下载完成后还进行了做种；起诉书称 Nvidia 虽采取了一些限制做种的措施，但并未完全停止。诉状还称 Nvidia 将这些盗版书籍分享给了 Adobe。上述内容均为原告的指控，尚未经法院认定，该案属于围绕 AI 训练数据版权问题的一系列诉讼之一。
 
 hackernews · DeepLogin · 11月29日 16:24 · [社区讨论](https://news.ycombinator.com/item?id=50689389)
 
-**「背景」** Anna&\#x27;s Archive 是从 Pirate Library Mirror（PiLiMi）项目发展而来的影子图书馆镜像，该项目在 2022 年 9 月完成了对 Z-Library 的完整复制（tool-2-1）。此次修订诉状指控 Nvidia 从 Anna&\#x27;s Archive、LibGen、Sci-Hub 和 Z-Library 等来源获取受版权保护的材料，用于 AI 训练（tool-2-3）。
+**「背景」** 这起指控发生在针对 AI 训练数据的版权诉讼持续升温之际。此前，Anthropic 已同意支付 15 亿美元，就作家指控其使用盗版书籍训练聊天机器人的集体诉讼达成和解；法院还认证了一个涵盖 Anthropic 从 LibGen 和 PiLiMi 获取书籍的权利人集体。该案区分了 AI 训练本身与使用盗版副本的行为，为后续针对其他 AI 公司数据来源的诉讼提供了参照。
 
-**「影响」** 若指控成立，使用影子图书馆数据训练模型的公司可能面临超出“下载”本身的版权风险，因为 BitTorrent 的上传与做种行为本身即构成向第三方分发。这也使下游使用第三方数据集的机构（如评论中提到的 Adobe）面临数据来源追溯问题。
+**「潜在影响」** 若指控成立，从影子图书馆获取训练数据的公司可能面临的不只是下载行为本身的责任，还包括 BitTorrent 上传和做种带来的传播责任；同时，像 Adobe 这样从上游数据提供方间接获得数据的“二级使用者”也可能被卷入诉讼。相关企业需要审查训练数据供应链的来源与授权记录。
 
-**「社区讨论」** 有评论者认为，在 Anthropic 和解之后，几乎所有用过 LibGen 数据集的 AI 公司都可能被起诉；也有人质疑 Adobe 的“合法 LLM”数据来源，担心二级数据使用者在主要数据聚合方被追责后如何自处。另有评论提出，BT 客户端可设计默认限容的后台做种池以减少用户无意中的分发行为。
+**「社区讨论」** 有评论者认为，在 Anthropic 和解之后，几乎所有使用 LibGen 作为数据集的 AI 公司都可能面临诉讼；也有人提出，Adobe 等二级数据使用者在主要数据聚合方被追责后处境如何尚不明朗。另有评论从技术角度建议 BT 客户端提供可配置的后台做种池，以控制存储占用。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Anna&#x27;s_Archive">Anna &#x27; s Archive - Wikipedia</a></li>
-<li><a href="https://www.yahoo.com/news/articles/nvidia-accused-pirating-books-train-154400469.html">Nvidia Accused of Pirating Books To Train AI in New Lawsuit</a></li>
+<li><a href="https://apnews.com/article/anthropic-copyright-authors-settlement-training-f294266bc79a16ec90d2ddccdf435164">Anthropic pays authors $1.5 billion to settle copyright ...</a></li>
+<li><a href="https://www.forensisgroup.com/resources/case-studies/bartz-v-anthropic-pbc-case-study-ai-training-data-copyright-infringement-claims-and-fair-use-in-generative-ai-litigation">Bartz v. Anthropic: AI Training, Fair Use, and $1.5B ...</a></li>
+<li><a href="https://authorsguild.org/advocacy/artificial-intelligence/what-authors-need-to-know-about-the-anthropic-settlement/">Bartz v. Anthropic Settlement: What Authors Need to Know</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI copyright`, `#training data`, `#Nvidia`, `#legal`, `#shadow libraries`
+**标签**: `#AI training data`, `#copyright litigation`, `#Nvidia`, `#shadow libraries`, `#legal/industry news`
 
 ---
