@@ -1,9 +1,8 @@
 name: Daily Horizon Summary
 
 on:
-  schedule:
-    # UTC 00:00 = 北京时间 08:00。GitHub 的定时任务高峰期可能延迟十几分钟。
-    - cron: '0 0 * * *'
+  # 定时触发已交给云服务器（08:05 检查，没生成就调 API 触发）。
+  # GitHub 自己的 schedule 在这个 fork 上连着几天不触发/延迟 7 小时，已移除。
   workflow_dispatch:      # Allow manual trigger
 
 jobs:
